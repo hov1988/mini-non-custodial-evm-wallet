@@ -12,6 +12,7 @@ func NewRootCmd() *cobra.Command {
 	cmd.AddCommand(NewNewCmd())
 	cmd.AddCommand(NewImportCmd())
 	cmd.AddCommand(NewAddressCmd())
+	cmd.AddCommand(NewSendCmd())
 
 	return cmd
 }

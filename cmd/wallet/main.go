@@ -1,7 +1,13 @@
 package main
 
-import "fmt"
+import (
+	"log"
+
+	"github.com/haykhovhannisyan/mini-non-custodial-evm-wallet/internal/cli"
+)
 
 func main() {
-	fmt.Println("Mini non-custodial EVM wallet")
+	if err := cli.Execute(); err != nil {
+		log.Fatal(err)
+	}
 }
